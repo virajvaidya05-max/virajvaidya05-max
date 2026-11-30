@@ -2,6 +2,22 @@
 #  About Me
 Python Enthusiast🐍<br>Binary & Database Explorer <br>Passionate about logic, data, and technology.<br>Always learning. Always building.
 
+## 🚀 My Projects
+
+Here are some of the projects I've been working on:
+
+| Project | Repository |
+|---|---|
+| 🏆 GitHub Badges | [github-badges](https://github.com/virajvaidya05-max/github-badges) |
+| 📘 ESP Guide | [Esp-guide](https://github.com/virajvaidya05-max/Esp-guide) |
+| 👨‍💻 GitHub Profile | [virajvaidya05-max](https://github.com/virajvaidya05-max/virajvaidya05-max) |
+| ⚡ Vrank VG | [Vrank_vg](https://github.com/virajvaidya05-max/Vrank_vg) |
+| 🎉 Festive G | [FESTIVE-G](https://github.com/virajvaidya05-max/FESTIVE-G) |
+| 💻 Desktop Tutorial | [desktop-tutorial](https://github.com/virajvaidya05-max/desktop-tutorial) |
+| 🏋️ Fitness Queue | [fitness_queue](https://github.com/virajvaidya05-max/fitness_queue) |
+
+---
+
 
 ##  SOCIALS:
 [![Discord](https://img.shields.io/badge/Discord-%237289DA.svg?logo=discord&logoColor=white)](https://discord.gg/_gunpowdermilkshake_84944) [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/gunpowdermilkshake_) ![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white) [![Pinterest](https://img.shields.io/badge/Pinterest-%23E60023.svg?logo=Pinterest&logoColor=white)](https://pinterest.com/virajvaidya2711) [![Quora](https://img.shields.io/badge/Quora-%23B92B27.svg?logo=Quora&logoColor=white)](https://quora.com/profile/Gunpowdermilkshake) [![Reddit](https://img.shields.io/badge/Reddit-%23FF4500.svg?logo=Reddit&logoColor=white)](https://reddit.com/user/u/Gunpowdermilkshake_0) [![Codepen](https://img.shields.io/badge/Codepen-000000?logo=codepen&logoColor=white)](https://codepen.io/gunpowdermilkshake_) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:virajvaidya2711@gmail.com) 

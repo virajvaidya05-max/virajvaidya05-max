@@ -60,6 +60,7 @@ Here are some of the projects I've been working on:
 <div align="center">
   <img src="https://profile-readme-generator.com/assets/snake.svg" alt="Snake animation" />
 </div>
+
 ## GitHub stats trophies
 
 [![GitHub profile statistics trophies](https://gitshine.com/trophy?username=virajvaidya05-max&theme=radical&no-bg=true&margin-w=4)](https://github.com/virajvaidya05-max?tab=achievements)

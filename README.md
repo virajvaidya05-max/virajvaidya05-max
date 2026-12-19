@@ -51,3 +51,8 @@ TROPHIES
 [![](https://komarev.com/ghpvc/?username=virajvaidya05-max&icon=0&color=0)](https://visitcount.itsvg.in)
 
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+
+
+## Project badges
+
+[![GitHub Badges](https://img.shields.io/static/v1?label=Project&message=GitHub%20Badges&color=2563EB&style=flat-square)](https://github.com/virajvaidya05-max/github-badges) [![ESP Guide](https://img.shields.io/static/v1?label=Project&message=ESP%20Guide&color=2563EB&style=flat-square)](https://github.com/virajvaidya05-max/Esp-guide) [![Vrank VG](https://img.shields.io/static/v1?label=Project&message=Vrank%20VG&color=2563EB&style=flat-square)](https://github.com/virajvaidya05-max/Vrank_vg) [![Festive G](https://img.shields.io/static/v1?label=Project&message=Festive%20G&color=2563EB&style=flat-square)](https://github.com/virajvaidya05-max/FESTIVE-G) [![Desktop Tutorial](https://img.shields.io/static/v1?label=Project&message=Desktop%20Tutorial&color=2563EB&style=flat-square)](https://github.com/virajvaidya05-max/desktop-tutorial) [![Fitness Queue](https://img.shields.io/static/v1?label=Project&message=Fitness%20Queue&color=2563EB&style=flat-square)](https://github.com/virajvaidya05-max/fitness_queue)

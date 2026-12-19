@@ -21,19 +21,9 @@ Hi, I’m Viraj Vaidya. I enjoy Python, exploring databases, and building projec
 
 [View recent contribution activity](https://github.com/virajvaidya05-max#contribution-activity)
 
-## 🚀 My Projects
+## Repositories
 
-Here are some of the projects I've been working on:
-
-| Project | Repository |
-|---|---|
-| 🏆 GitHub Badges | [github-badges](https://github.com/virajvaidya05-max/github-badges) |
-| 📘 ESP Guide | [Esp-guide](https://github.com/virajvaidya05-max/Esp-guide) |
-| 👨‍💻 GitHub Profile | [virajvaidya05-max](https://github.com/virajvaidya05-max/virajvaidya05-max) |
-| ⚡ Vrank VG | [Vrank_vg](https://github.com/virajvaidya05-max/Vrank_vg) |
-| 🎉 Festive G | [FESTIVE-G](https://github.com/virajvaidya05-max/FESTIVE-G) |
-| 💻 Desktop Tutorial | [desktop-tutorial](https://github.com/virajvaidya05-max/desktop-tutorial) |
-| 🏋️ Fitness Queue | [fitness_queue](https://github.com/virajvaidya05-max/fitness_queue) |
+[Browse all my public repositories](https://github.com/virajvaidya05-max?tab=repositories)
 
 ---
 
@@ -78,6 +68,3 @@ These trophy cards summarize public stats through a third-party service. [GitHub
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
 
 
-## Project badges
-
-[![GitHub Badges](https://img.shields.io/static/v1?label=Project&message=GitHub%20Badges&color=2563EB&style=flat-square)](https://github.com/virajvaidya05-max/github-badges) [![ESP Guide](https://img.shields.io/static/v1?label=Project&message=ESP%20Guide&color=2563EB&style=flat-square)](https://github.com/virajvaidya05-max/Esp-guide) [![Vrank VG](https://img.shields.io/static/v1?label=Project&message=Vrank%20VG&color=2563EB&style=flat-square)](https://github.com/virajvaidya05-max/Vrank_vg) [![Festive G](https://img.shields.io/static/v1?label=Project&message=Festive%20G&color=2563EB&style=flat-square)](https://github.com/virajvaidya05-max/FESTIVE-G) [![Desktop Tutorial](https://img.shields.io/static/v1?label=Project&message=Desktop%20Tutorial&color=2563EB&style=flat-square)](https://github.com/virajvaidya05-max/desktop-tutorial) [![Fitness Queue](https://img.shields.io/static/v1?label=Project&message=Fitness%20Queue&color=2563EB&style=flat-square)](https://github.com/virajvaidya05-max/fitness_queue)

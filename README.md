@@ -48,6 +48,8 @@ Here are some of the projects I've been working on:
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=600&color=00FF41&center=true&vCenter=true&width=700&height=120&lines=root@kali:~$+./access_gunpowder.sh;>+bypassing+firewall...+[OK];>+decrypting+identity...+[OK];>+ACCESS+GRANTED;GUNPOWDER+MILKSHAKE_" alt="Gunpowder Milkshake terminal boot" />
 
+</div>
+
 ## 📊 GitHub Stats
 
 ![](https://github-readme-stats.shion.dev/api?username=virajvaidya05-max&theme=darcula&hide_border=false&include_all_commits=true&count_private=false)<br/>

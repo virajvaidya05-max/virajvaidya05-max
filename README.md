@@ -1,6 +1,25 @@
 # VIRAJ𔒝 
-#  About Me
-Python Enthusiast🐍<br>Binary & Database Explorer <br>Passionate about logic, data, and technology.<br>Always learning. Always building.
+# About Me
+
+Hi, I’m Viraj Vaidya. I enjoy Python, exploring databases, and building projects that bring logic and data together. I’m always learning and improving my work.
+
+## Daily work
+
+### December 19, 2026
+
+- Added linked project badges to this profile.
+- Documented GitHub achievements in [github-badges](https://github.com/virajvaidya05-max/github-badges).
+
+### Ongoing focus
+
+- Practice Python and explore databases.
+- Improve project documentation and keep project links up to date.
+
+### Contribution calendar
+
+[![Daily GitHub contributions](https://ghchart.rshah.org/virajvaidya05-max)](https://github.com/virajvaidya05-max#contribution-activity)
+
+[View recent contribution activity](https://github.com/virajvaidya05-max#contribution-activity)
 
 ## 🚀 My Projects
 
@@ -39,8 +58,11 @@ Here are some of the projects I've been working on:
 <div align="center">
   <img src="https://profile-readme-generator.com/assets/snake.svg" alt="Snake animation" />
 </div>
-TROPHIES
-<br>(https://github-profile-trophy.vercel.app/?username=virajvaidya05-max&theme=radical&no-frame=false&no-bg=true&margin-w=4)
+## GitHub stats trophies
+
+[![GitHub profile statistics trophies](https://gitshine.com/trophy?username=virajvaidya05-max&theme=radical&no-bg=true&margin-w=4)](https://github.com/virajvaidya05-max?tab=achievements)
+
+These trophy cards summarize public stats through a third-party service. [GitHub achievements](https://github.com/virajvaidya05-max?tab=achievements) are awarded separately.
 
 ###  Random Quote
 ![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark)
